@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|d:\\users\\andex\\documents\\proyecto_selenium\\proyecto_prueba\\proyecto_prueba.test\\pageobjectpatten\\freshmarkettest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|solutionrelative:proyecto_prueba.test\\pageobjectpatten\\freshmarkettest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|d:\\users\\andex\\documents\\proyecto_selenium\\proyecto_prueba\\proyecto_prueba.test\\pageobjectpatten\\models\\testsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|solutionrelative:proyecto_prueba.test\\pageobjectpatten\\models\\testsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|d:\\users\\andex\\documents\\proyecto_selenium\\proyecto_prueba\\proyecto_prueba.test\\pageobjectpatten\\testbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|solutionrelative:proyecto_prueba.test\\pageobjectpatten\\testbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|d:\\users\\andex\\documents\\proyecto_selenium\\proyecto_prueba\\proyecto_prueba.test\\pageobjectpatten\\helpers\\uitestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|solutionrelative:proyecto_prueba.test\\pageobjectpatten\\helpers\\uitestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|d:\\users\\andex\\documents\\proyecto_selenium\\proyecto_prueba\\proyecto_prueba.test\\pageobjectpatten\\factories\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|solutionrelative:proyecto_prueba.test\\pageobjectpatten\\factories\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|d:\\users\\andex\\documents\\proyecto_selenium\\proyecto_prueba\\proyecto_prueba.test\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F12490D6-E289-4B61-A2E1-3502364EC988}|Proyecto_prueba.test\\Proyecto_prueba.test.csproj|solutionrelative:proyecto_prueba.test\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestBase.cs",
+              "DocumentMoniker": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\TestBase.cs",
+              "RelativeDocumentMoniker": "Proyecto_prueba.test\\PageObjectPatten\\TestBase.cs",
+              "ToolTip": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\TestBase.cs",
+              "RelativeToolTip": "Proyecto_prueba.test\\PageObjectPatten\\TestBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T03:30:49.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FreshMarketTest.cs",
+              "DocumentMoniker": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\FreshMarketTest.cs",
+              "RelativeDocumentMoniker": "Proyecto_prueba.test\\PageObjectPatten\\FreshMarketTest.cs",
+              "ToolTip": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\FreshMarketTest.cs",
+              "RelativeToolTip": "Proyecto_prueba.test\\PageObjectPatten\\FreshMarketTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T03:39:16.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UITestContext.cs",
+              "DocumentMoniker": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\Helpers\\UITestContext.cs",
+              "RelativeDocumentMoniker": "Proyecto_prueba.test\\PageObjectPatten\\Helpers\\UITestContext.cs",
+              "ToolTip": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\Helpers\\UITestContext.cs",
+              "RelativeToolTip": "Proyecto_prueba.test\\PageObjectPatten\\Helpers\\UITestContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T03:32:56.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestSettings.cs",
+              "DocumentMoniker": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\Models\\TestSettings.cs",
+              "RelativeDocumentMoniker": "Proyecto_prueba.test\\PageObjectPatten\\Models\\TestSettings.cs",
+              "ToolTip": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\Models\\TestSettings.cs",
+              "RelativeToolTip": "Proyecto_prueba.test\\PageObjectPatten\\Models\\TestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T03:27:28.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebDriverFactory.cs",
+              "DocumentMoniker": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\Factories\\WebDriverFactory.cs",
+              "RelativeDocumentMoniker": "Proyecto_prueba.test\\PageObjectPatten\\Factories\\WebDriverFactory.cs",
+              "ToolTip": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\PageObjectPatten\\Factories\\WebDriverFactory.cs",
+              "RelativeToolTip": "Proyecto_prueba.test\\PageObjectPatten\\Factories\\WebDriverFactory.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T03:42:51.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\appsettings.json",
+              "RelativeDocumentMoniker": "Proyecto_prueba.test\\appsettings.json",
+              "ToolTip": "D:\\Users\\andex\\Documents\\proyecto_selenium\\Proyecto_prueba\\Proyecto_prueba.test\\appsettings.json",
+              "RelativeToolTip": "Proyecto_prueba.test\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-27T03:21:53.382Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
